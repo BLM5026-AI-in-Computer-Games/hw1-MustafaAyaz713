@@ -108,7 +108,7 @@ ve iki farklı sezgisel (heuristic) yöntem uygulanmıştır.
 
 ## Preparered
 
-Ad Soyad: Mustafa Ayaz
-Ders: Bilgisayar Oyunlarında Yapay Zeka
-Kurum: Bursa Teknik Üniversitesi
-Tarih: Ekim 2025
+- Ad Soyad: Mustafa Ayaz
+- Ders: Bilgisayar Oyunlarında Yapay Zeka
+- Kurum: Bursa Teknik Üniversitesi
+- Tarih: Ekim 2025
